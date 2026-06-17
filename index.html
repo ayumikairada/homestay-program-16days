@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Japan Homestay Experience – 16 Days / 14-Night – AL Tsunagaru Travel</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --navy: #1a2c4e;
+  --gold: #c4983a;
+  --teal: #4e7fa0;
+  --light-gold: #f5e6c3;
+  --off-white: #fafaf8;
+  --alt-bg: #f0ede8;
+  --text: #333;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  background: #e8e4de;
+  color: var(--text);
+}
+
+.flyer {
+  max-width: 860px;
+  margin: 0 auto;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.18);
+}
+
+/* ── HERO ── */
+.hero {
+  background-color: #0d1b2e;
+  background-image: url('https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=1400&q=80');
+  background-size: cover;
+  background-position: center 40%;
+  position: relative;
+  padding: 64px 56px 56px;
+  text-align: center;
+  color: white;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom,
+    rgba(10,20,40,0.72) 0%,
+    rgba(10,20,40,0.80) 60%,
+    rgba(10,20,40,0.90) 100%);
+}
+
+.hero > * { position: relative; z-index: 1; }
+
+/* Logo */
+.logo-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.logo-mark {
+  width: 58px;
+  height: 58px;
+}
+
+.company-name {
+  font-family: 'Lato', sans-serif;
+  font-weight: 300;
+  font-size: 11px;
+  letter-spacing: 5px;
+  color: var(--gold);
+  text-transform: uppercase;
+}
+
+.hero-rule {
+  width: 56px;
+  height: 1px;
+  background: var(--gold);
+  margin: 0 auto 22px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  line-height: 1.15;
+  margin-bottom: 12px;
+}
+
+.hero-italic {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 17px;
+  color: var(--light-gold);
+  letter-spacing: 1px;
+  margin-bottom: 24px;
+}
+
+.hero-pills {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.pill {
+  background: rgba(196,152,58,0.20);
+  border: 1px solid rgba(196,152,58,0.55);
+  color: #f0deb0;
+  font-size: 10.5px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 6px 16px;
+  border-radius: 2px;
+}
+
+/* ── STATS BAR ── */
+.stats {
+  background: var(--navy);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.stat {
+  padding: 24px 12px;
+  text-align: center;
+  border-right: 1px solid rgba(255,255,255,0.08);
+}
+.stat:last-child { border-right: none; }
+
+.stat-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  color: var(--gold);
+  display: block;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.stat-lbl {
+  font-size: 9.5px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.50);
+}
+
+/* ── SECTIONS ── */
+.section {
+  padding: 52px 56px;
+  background: var(--off-white);
+}
+.section.alt { background: var(--alt-bg); }
+
+.sec-head {
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.sec-eyebrow {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+
+.sec-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+.sec-rule {
+  width: 48px;
+  height: 2px;
+  background: var(--gold);
+  margin: 0 auto;
+}
+
+/* ── HIGHLIGHTS GRID ── */
+.hi-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.hi-card {
+  background: white;
+  border-left: 3px solid var(--gold);
+  padding: 22px 22px 22px 20px;
+  border-radius: 0 3px 3px 0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.hi-icon {
+  font-size: 26px;
+  display: block;
+  margin-bottom: 9px;
+}
+
+.hi-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 7px;
+}
+
+.hi-text {
+  font-size: 12.5px;
+  color: #555;
+  line-height: 1.65;
+}
+
+/* ── ITINERARY ── */
+.itin-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.itin-card {
+  background: white;
+  border-top: 3px solid var(--teal);
+  padding: 18px 16px;
+  border-radius: 0 0 3px 3px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.itin-card.gold-top  { border-top-color: var(--gold); }
+.itin-card.navy-top  { border-top-color: var(--navy); }
+
+.itin-day-lbl {
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--teal);
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+.itin-card.gold-top .itin-day-lbl { color: var(--gold); }
+.itin-card.navy-top .itin-day-lbl { color: var(--navy); }
+
+.itin-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 13.5px;
+  color: var(--navy);
+  font-weight: 700;
+  margin-bottom: 6px;
+  line-height: 1.3;
+}
+
+.itin-desc {
+  font-size: 11px;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* ── INCLUSIONS ── */
+.incl-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 36px;
+}
+
+.incl-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 13px;
+  color: #444;
+  line-height: 1.5;
+}
+
+.incl-check {
+  color: var(--gold);
+  font-size: 16px;
+  flex-shrink: 0;
+  margin-top: 0;
+  line-height: 1.5;
+}
+
+/* ── PRICE ── */
+.price-section {
+  background: var(--navy);
+  padding: 56px 56px;
+  text-align: center;
+  color: white;
+}
+
+.price-eyebrow {
+  font-size: 10px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.40);
+  display: block;
+  margin-bottom: 10px;
+}
+
+.price-main {
+  font-family: 'Playfair Display', serif;
+  font-size: 62px;
+  color: var(--gold);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.price-per {
+  font-size: 20px;
+  color: rgba(255,255,255,0.55);
+}
+
+.price-usd {
+  font-size: 14px;
+  color: rgba(255,255,255,0.40);
+  margin-top: 6px;
+  margin-bottom: 16px;
+  font-style: italic;
+}
+
+.price-note {
+  font-size: 11px;
+  color: rgba(255,255,255,0.30);
+  max-width: 420px;
+  margin: 0 auto 30px;
+  line-height: 1.8;
+  letter-spacing: 0.3px;
+}
+
+.cta-btn {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--navy);
+  padding: 15px 44px;
+  font-family: 'Lato', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  border-radius: 2px;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+.cta-btn:hover { opacity: 0.88; }
+
+/* ── CONTACT ── */
+.contact {
+  background: #f5f3ef;
+  padding: 38px 56px;
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  flex-wrap: wrap;
+}
+
+.contact-logo-area {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
+.contact-logo-text .co-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--navy);
+  display: block;
+  line-height: 1.2;
+}
+
+.contact-logo-text .co-sub {
+  font-size: 9.5px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.contact-divider {
+  width: 1px;
+  height: 54px;
+  background: #d5d0c8;
+  flex-shrink: 0;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  flex: 1;
+}
+
+.contact-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  color: #444;
+}
+
+.contact-icon {
+  color: var(--gold);
+  font-size: 15px;
+  width: 20px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+/* ── FOOTER ── */
+.footer {
+  background: var(--navy);
+  color: rgba(255,255,255,0.30);
+  text-align: center;
+  font-size: 9.5px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 13px;
+}
+</style>
+</head>
+<body>
+<div class="flyer">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="logo-block">
+      <img class="logo-mark" src="data:image/jpeg;base64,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" alt="AL Tsunagaru Travel Logo">
+      <span class="company-name">AL Tsunagaru Travel</span>
+    </div>
+
+    <div class="hero-rule"></div>
+
+    <h1>Japan Homestay<br>Experience</h1>
+    <p class="hero-italic">Educational Travel Program – 16 Days / 14-Night Homestay</p>
+
+    <div class="hero-pills">
+      <span class="pill">16 Days</span>
+      <span class="pill">Tokyo · Hakone</span>
+      <span class="pill">14-Night Homestay</span>
+      <span class="pill">Age 18+</span>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="stat">
+      <span class="stat-num">16</span>
+      <span class="stat-lbl">Days</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">14</span>
+      <span class="stat-lbl">Nights Homestay</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">8</span>
+      <span class="stat-lbl">Language Workshops</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">20+</span>
+      <span class="stat-lbl">Activities</span>
+    </div>
+  </div>
+
+  <!-- HIGHLIGHTS -->
+  <div class="section">
+    <div class="sec-head">
+      <span class="sec-eyebrow">What You'll Experience</span>
+      <h2 class="sec-title">Program Highlights</h2>
+      <div class="sec-rule"></div>
+    </div>
+    <div class="hi-grid">
+      <div class="hi-card">
+        <span class="hi-icon">🏠</span>
+        <div class="hi-title">14-Night Homestay</div>
+        <div class="hi-text">Live with a carefully matched Japanese host family for two full weeks — sharing meals, daily life, and genuine cultural exchange that no hotel can offer.</div>
+      </div>
+      <div class="hi-card">
+        <span class="hi-icon">📚</span>
+        <div class="hi-title">8 Progressive Language Workshops</div>
+        <div class="hi-text">Three-hour morning sessions on everyday Japanese conversation, writing, and cultural etiquette — taught by professional instructors over the full two weeks.</div>
+      </div>
+      <div class="hi-card">
+        <span class="hi-icon">🗼</span>
+        <div class="hi-title">Tokyo Landmarks &amp; Neighbourhoods</div>
+        <div class="hi-text">Senso-ji Temple, Meiji Shrine, Harajuku, Shibuya Crossing, Asakusa, and Ueno Park — the very best of Tokyo explored at depth over multiple days.</div>
+      </div>
+      <div class="hi-card">
+        <span class="hi-icon">⛰️</span>
+        <div class="hi-title">Hakone Nature Excursion</div>
+        <div class="hi-text">A full day in Japan's volcanic national park — ropeway over the mountains, Lake Ashi sightseeing cruise, and breathtaking views of Mount Fuji.</div>
+      </div>
+      <div class="hi-card">
+        <span class="hi-icon">👘</span>
+        <div class="hi-title">Cultural Arts &amp; Traditions</div>
+        <div class="hi-text">Kimono dressing, traditional tea ceremony, Japanese sweets (wagashi) cooking class, Fukagawa Edo Museum, and a stroll through Hamarikyu Gardens.</div>
+      </div>
+      <div class="hi-card">
+        <span class="hi-icon">✨</span>
+        <div class="hi-title">Tokyo Disneyland &amp; teamLab Planets</div>
+        <div class="hi-text">A full day at Tokyo Disneyland plus teamLab Planets Toyosu — world-renowned immersive digital art that transforms the way you see the world.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ITINERARY -->
+  <div class="section alt">
+    <div class="sec-head">
+      <span class="sec-eyebrow">16-Day Journey</span>
+      <h2 class="sec-title">Daily Itinerary at a Glance</h2>
+      <div class="sec-rule"></div>
+    </div>
+    <div class="itin-grid">
+      <div class="itin-card">
+        <div class="itin-day-lbl">Day 01</div>
+        <div class="itin-title">Arrival in Tokyo</div>
+        <div class="itin-desc">Airport welcome with private HiAce transfer, hotel check-in, welcome orientation, free evening.</div>
+      </div>
+      <div class="itin-card">
+        <div class="itin-day-lbl">Day 02</div>
+        <div class="itin-title">Meet Your Host Family</div>
+        <div class="itin-desc">Suica card orientation, host family matching introduction, homestay move-in and first family dinner.</div>
+      </div>
+      <div class="itin-card">
+        <div class="itin-day-lbl">Day 03</div>
+        <div class="itin-title">Japanese Daily Life</div>
+        <div class="itin-desc">A free day with your host family — neighbourhood, local routines, and daily life at home.</div>
+      </div>
+      <div class="itin-card navy-top">
+        <div class="itin-day-lbl">Day 04 · Workshop 1</div>
+        <div class="itin-title">Language Class + Asakusa</div>
+        <div class="itin-desc">Morning language workshop (3 hrs) · Senso-ji Temple, Kaminarimon Gate, Nakamise shopping.</div>
+      </div>
+      <div class="itin-card navy-top">
+        <div class="itin-day-lbl">Day 05 · Workshop 2</div>
+        <div class="itin-title">Meiji Shrine &amp; Shibuya</div>
+        <div class="itin-desc">Morning language workshop · Meiji Jingu Shrine, Harajuku Takeshita Street, Shibuya Crossing.</div>
+      </div>
+      <div class="itin-card navy-top">
+        <div class="itin-day-lbl">Day 06</div>
+        <div class="itin-title">Hakone Excursion</div>
+        <div class="itin-desc">Full-day: Hakone Ropeway · Owakudani Valley · Lake Ashi sightseeing cruise · Mt. Fuji views.</div>
+      </div>
+      <div class="itin-card navy-top">
+        <div class="itin-day-lbl">Day 07 · Workshop 3</div>
+        <div class="itin-title">Community &amp; Campus</div>
+        <div class="itin-desc">Morning language workshop · Community service activity + Japanese university campus visit.</div>
+      </div>
+      <div class="itin-card navy-top">
+        <div class="itin-day-lbl">Day 08 · Workshop 4</div>
+        <div class="itin-title">teamLab Planets Toyosu</div>
+        <div class="itin-desc">Morning language workshop · Calligraphy session · Immersive digital art at teamLab Planets.</div>
+      </div>
+      <div class="itin-card gold-top">
+        <div class="itin-day-lbl">Days 09 – 10</div>
+        <div class="itin-title">Host Family Weekend</div>
+        <div class="itin-desc">Two free days — travel, explore, or relax with your host family entirely at your own pace.</div>
+      </div>
+      <div class="itin-card navy-top">
+        <div class="itin-day-lbl">Day 11 · Workshop 5</div>
+        <div class="itin-title">Kimono &amp; Tea Ceremony</div>
+        <div class="itin-desc">Morning language workshop · Kimono dressing, traditional tea ceremony, Hamarikyu Gardens.</div>
+      </div>
+      <div class="itin-card navy-top">
+        <div class="itin-day-lbl">Day 12 · Workshop 6</div>
+        <div class="itin-title">Japanese Sweets &amp; Fukagawa</div>
+        <div class="itin-desc">Morning language workshop · Wagashi sweets cooking class, Fukagawa Edo Museum.</div>
+      </div>
+      <div class="itin-card navy-top">
+        <div class="itin-day-lbl">Day 13</div>
+        <div class="itin-title">Tokyo Disneyland</div>
+        <div class="itin-desc">Full-day 1-day pass — enjoy Japan's most beloved theme park with your classmates.</div>
+      </div>
+      <div class="itin-card navy-top">
+        <div class="itin-day-lbl">Day 14 · Workshop 7</div>
+        <div class="itin-title">Tokyo National Museum</div>
+        <div class="itin-desc">Morning language workshop · Tokyo National Museum treasures, Ueno Park.</div>
+      </div>
+      <div class="itin-card navy-top">
+        <div class="itin-day-lbl">Day 15 · Workshop 8</div>
+        <div class="itin-title">Final Workshop &amp; Farewell</div>
+        <div class="itin-desc">Final language session, reflection presentations, certificate ceremony, free afternoon in Ginza.</div>
+      </div>
+      <div class="itin-card gold-top">
+        <div class="itin-day-lbl">Day 16</div>
+        <div class="itin-title">Departure Day</div>
+        <div class="itin-desc">Farewell breakfast with host family · Transfer to airport · Until next time, Japan.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INCLUSIONS -->
+  <div class="section">
+    <div class="sec-head">
+      <span class="sec-eyebrow">Package Inclusions</span>
+      <h2 class="sec-title">What's Included</h2>
+      <div class="sec-rule"></div>
+    </div>
+    <div class="incl-grid">
+      <div class="incl-item">
+        <span class="incl-check">✦</span>
+        <span>1 night hotel in Tokyo (Shinjuku Washington Annex, breakfast included)</span>
+      </div>
+      <div class="incl-item">
+        <span class="incl-check">✦</span>
+        <span>14 nights homestay with host family (breakfast &amp; dinner daily)</span>
+      </div>
+      <div class="incl-item">
+        <span class="incl-check">✦</span>
+        <span>Airport arrival transfer (private HiAce)</span>
+      </div>
+      <div class="incl-item">
+        <span class="incl-check">✦</span>
+        <span>Private HiAce with English-speaking driver (10 program days)</span>
+      </div>
+      <div class="incl-item">
+        <span class="incl-check">✦</span>
+        <span>8 Japanese language &amp; culture workshops (3 hours each, 9–12am)</span>
+      </div>
+      <div class="incl-item">
+        <span class="incl-check">✦</span>
+        <span>English-speaking guide (airport day + 10 guided days)</span>
+      </div>
+      <div class="incl-item">
+        <span class="incl-check">✦</span>
+        <span>Host family placement, orientation &amp; 24-hour support</span>
+      </div>
+      <div class="incl-item">
+        <span class="incl-check">✦</span>
+        <span>Suica transportation card (preloaded ¥1,500)</span>
+      </div>
+      <div class="incl-item">
+        <span class="incl-check">✦</span>
+        <span>Hakone Ropeway (Sounzan–Togendai) + Lake Ashi Sightseeing Cruise</span>
+      </div>
+      <div class="incl-item">
+        <span class="incl-check">✦</span>
+        <span>teamLab Planets TOKYO admission</span>
+      </div>
+      <div class="incl-item">
+        <span class="incl-check">✦</span>
+        <span>Kimono dressing &amp; traditional tea ceremony experience (Shinjuku)</span>
+      </div>
+      <div class="incl-item">
+        <span class="incl-check">✦</span>
+        <span>Japanese Sweets Cooking Class + Fukagawa Edo Museum</span>
+      </div>
+      <div class="incl-item">
+        <span class="incl-check">✦</span>
+        <span>Tokyo Disneyland 1-day pass</span>
+      </div>
+      <div class="incl-item">
+        <span class="incl-check">✦</span>
+        <span>Tokyo National Museum admission</span>
+      </div>
+      <div class="incl-item">
+        <span class="incl-check">✦</span>
+        <span>Farewell ceremony with certificate presentation</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRICE -->
+  <div class="price-section">
+    <span class="price-eyebrow">Starting From</span>
+    <div class="price-main">¥551,750 <span class="price-per">/ person</span></div>
+    <p class="price-usd">≈ USD 3,445 per person (for reference only)</p>
+    <p class="price-note">
+      Based on a group of 6 participants · Travel dates to be confirmed<br>
+      Payment recommended in JPY · USD rate is for reference only
+    </p>
+    <a class="cta-btn" href="mailto:to-labell.me@tsunagaru.co.jp">Enquire Now</a>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="contact">
+    <div class="contact-logo-area">
+      <img src="data:image/jpeg;base64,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" width="46" height="46" alt="AL Tsunagaru Travel Logo">
+      <div class="contact-logo-text">
+        <span class="co-name">AL Tsunagaru Travel</span>
+        <span class="co-sub">Tokyo, Japan</span>
+      </div>
+    </div>
+
+    <div class="contact-divider"></div>
+
+    <div class="contact-info">
+      <div class="contact-row">
+        <span class="contact-icon">✉</span>
+        <span>to-labell.me@tsunagaru.co.jp</span>
+      </div>
+      <div class="contact-row">
+        <span class="contact-icon">💬</span>
+        <span>WhatsApp: +81-80-4716-8765</span>
+      </div>
+      <div class="contact-row">
+        <span class="contact-icon">📍</span>
+        <span>REGRARD NINGYOCHO 6F, Nihonbashihisamatsucho, Chuo City, Tokyo 103-500</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    AL Tsunagaru Travel &nbsp;·&nbsp; Japan Homestay Experience &nbsp;·&nbsp; Educational Travel Program &nbsp;·&nbsp; Ref: T26educational_tripKWT
+  </div>
+
+</div>
+</body>
+</html>
