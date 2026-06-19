@@ -69,8 +69,8 @@ body {
 }
 
 .logo-mark {
-  width: 58px;
-  height: 58px;
+  max-height: 58px;
+  width: auto;
 }
 
 .company-name {
@@ -420,6 +420,38 @@ body {
   flex-shrink: 0;
 }
 
+
+/* ── NOTES ── */
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.note-card {
+  background: white;
+  border-top: 3px solid var(--gold);
+  padding: 22px 20px;
+  border-radius: 0 0 3px 3px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.note-icon {
+  font-size: 24px;
+  display: block;
+  margin-bottom: 8px;
+}
+.note-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 6px;
+}
+.note-text {
+  font-size: 12px;
+  color: #555;
+  line-height: 1.65;
+}
+
 /* ── FOOTER ── */
 .footer {
   background: var(--navy);
@@ -451,8 +483,7 @@ body {
       <span class="pill">16 Days</span>
       <span class="pill">Tokyo · Hakone</span>
       <span class="pill">14-Night Homestay</span>
-      <span class="pill">Age 18+</span>
-    </div>
+          </div>
   </div>
 
   <!-- STATS -->
@@ -612,7 +643,7 @@ body {
     <div class="incl-grid">
       <div class="incl-item">
         <span class="incl-check">✦</span>
-        <span>1 night hotel in Tokyo (Shinjuku Washington Annex, breakfast included)</span>
+        <span>1 night hotel in Tokyo (breakfast included)</span>
       </div>
       <div class="incl-item">
         <span class="incl-check">✦</span>
@@ -673,10 +704,37 @@ body {
     </div>
   </div>
 
+
+  <!-- NOTES -->
+  <div class="section">
+    <div class="sec-head">
+      <span class="sec-eyebrow">Important Information</span>
+      <h2 class="sec-title">Homestay Conditions</h2>
+      <div class="sec-rule"></div>
+    </div>
+    <div class="notes-grid">
+      <div class="note-card">
+        <span class="note-icon">🛏️</span>
+        <div class="note-title">Room Arrangement</div>
+        <div class="note-text">Two students will be assigned to each host family and will share a room. If a student requires a private single room, please enquire separately — a single-room supplement applies.</div>
+      </div>
+      <div class="note-card">
+        <span class="note-icon">🚿</span>
+        <div class="note-title">Shared Facilities</div>
+        <div class="note-text">The bathroom and toilet are shared with the host family. This is standard practice for homestay programs in Japan and is part of the authentic cultural experience.</div>
+      </div>
+      <div class="note-card">
+        <span class="note-icon">🍽️</span>
+        <div class="note-title">Dietary Accommodations</div>
+        <div class="note-text">Full halal-certified meals cannot be guaranteed by host families. However, pork-free, alcohol-free, and vegetarian (meat-free) options are available. Each student's dietary requirements and religious needs are taken into account during the family matching process.</div>
+      </div>
+    </div>
+  </div>
+
   <!-- PRICE -->
   <div class="price-section">
     <span class="price-eyebrow">Starting From</span>
-    <div class="price-main">¥551,750 <span class="price-per">/ person</span></div>
+    <div class="price-main">¥551,800 <span class="price-per">/ person</span></div>
     <p class="price-usd">≈ USD 3,445 per person (for reference only)</p>
     <p class="price-note">
       Based on a group of 6 participants · Travel dates to be confirmed<br>
@@ -688,7 +746,7 @@ body {
   <!-- CONTACT -->
   <div class="contact">
     <div class="contact-logo-area">
-      <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCACZALMDASIAAhEBAxEB/8QAHAABAAMBAQEBAQAAAAAAAAAAAAYHCAUEAwEC/8QAPhAAAQMDAgQCBAwFBAMAAAAAAQACAwQFEQYhBxIxQVFhExQicQgyMzdCYnJ0gbGywRUjUpGhF1aU0iQ0U//EABoBAQEBAQEBAQAAAAAAAAAAAAAEBQMCAQb/xAA0EQACAQMBAwsDAgcAAAAAAAAAAQIDBBEhBTFRBhIiMjNBYXGRodETFfAUIxZCUoHB4fH/2gAMAwEAAhEDEQA/AMZIiIAiIgCIiAIiIAitzg3wr/jkbL7qWF7La4ZpqbJa6oz9Mkbhnh3PXp1jXFXh/W6MuXpI+eptE7j6vUEbtPXkf4OHj0I3HcD26clHnHJVoOfMT1IQiIvB1CKQ6C0ldNYXptvt7eSNuHVFQ4ZZAzxPiT2Hf3AkWhxJ4NQUtihrdJsmlqKSLFRTvcXPqQOr2/X+qNiOgBGD7jTlJZRynWhCSi3qyjkX6QQcEYIX4vB1CIiAIiIAiIgCIiAIiIAiIgCIiAK3+CvC83Yw6j1HARbhh9LSvH/s+D3D+jwH0vd8as9LVltt+oaGsu9v/iFDDKHTU+cc4/fBwcHY4wdith2K52+8WmnuNqqI56SZmY3s6Y8COxHQjsu9CCk9SO7qypxxHv7z2tAaA1oAA2AHZeW726iu9tnt1xpmVNLO3lkjeNiP2I6gjcFepFbgyE2nlGU+KvD+t0ZcvSR89TaJ3H1eoI3aevI/wcPHoRuO4HJ0FpK6awvTbfb28kbcOqKhwyyBnifEnsO/uBI0jxb1Fp+x6UqIb7Tx13rjDHDQk+1OfH6oBwebttjfC4PwfL/p2r0wyy26mjoblTDnqoScunPQzAndwO230dh0xmR0o/Uxk1I3NT6POxr+ak30hpy16WssVqtUPJG3eSR275X93uPcn/HQbBdhEVaSSwjMlJyeWU7xr4Xi5CbUmm6fFcMvq6Rg+X8XsH9fiPpe/wCNn8gg4IwQtvVdRBSUstVVTRwwRML5JHuw1rRuST2CyTxTvVmv+s6u5WOh9VpX7F2MesPBOZeX6PNtt5ZO5KkuIRTyjUsqs5rmvu7yLIiKYuCIv6jY+SRscbHPe4hrWtGSSegAQH8orDsHCLVNbD63dohZqTkLgZhzzP2J5WxNPMXbdDg+9fTiVadKaVsNHZLVU0d0vRfmtqmkudHs7IxktGeYADty56nImV3SlJQg8vw19XuOjpSSy1grhERUnMIiIAiIgCIiAKZcLte1+i7pkc9Ra53D1qlz+HOzwcP7EbHsRDUX1Np5R5lFSWGbXsl0oL1a4LnbKllRSzt5mPb/AJBHYjoQdwVxeIms7ZoyzGsrCJqqXIpaVrsOld+zR3PbzJAOceG+vbroqskdTMFXQzZM1I95a0uxs9p35XdN8bjY9iOHqe/XPUl5mut1nM1RLsANmxt7MaOzR4fickkql3HR03kEbHE9dw1PfrnqS8zXW6zmaol2AGzY29mNHZo8PxOSSV5bVX1lruMFwt9RJTVUD+eORh3af3HYg7EbFeZFNnvNDCSwaq4UcQqPWdu9BP6OmvEDM1FODs8f/Rni3xHUH8CZrV1EFJSy1VVNHDBEwvkke7DWtG5JPYLFNqr6y13GC4W+okpqqB/PHIw7tP7jsQdiNipjxA4k33WNtp6CaJtHSRMaamOAktnkH0neDc9G74Pc7YpjcYjrvM+pY5nmO49vGHiTPqyqda7W6SGyRP2HR1S4dHuHZvg38TvgCuF1qfT10mpYqj0AiE+fQMkPK6UBpcXNH9AaMlxw3z6r40dsmuVwbQ2WGruE7yQxkdP7RGTvgE7Y5T5ZPhkyyqZy2y+FNQSjFHPRXRo/gRd66CKfU9y/hsYJ/wDEhxLIB9rPK0nrtzK4tI6G0vpRjX2q2RMqGx8jqqX25XDuS49M98YHksS629a0NIPnPw3evxkvpWNWer0RnnQPCPU2pnMqaqI2i3ZGZqlhD3j6jOp7bnA32JV7ae0XpDQ0bq232wyVbI8OqZTzv2G55nezHnff2W+JXK4hcX9P6cBpLeRdriOscErfRxkHGHvGRnboMnxwqC1pr3UurHuFzrfR0ztzS0+Y4Sdty3PtHYbuJxjbCljTvtpPNXoU+HH/AC/Y6uVC20j0pE1418QpLpco6TTt2qRFAxwqX0r8RnJbjDxu7oBkYG5ALsqoySTknJK/EW/QoQoQUIbkQTm5y5zCIi7HgIutpPTt01ReorTaIBLO/wBpznHDY2ZAL3Hs0ZHTJ8ATstG6A4OadsEEVTd423e5tcH+kfkRRkHIDWZ397s/h0WffbSoWS/cevBbyihbTrdUy4i2/XWKyVzeWts9vqRzh+JaZjvaGcHcdRzO38z4rkTcPNDyv5naWtYP1IA0f2GPBZMOU9B9aDXo/gqezJ9zRjdFrev4S8P6xwc6wMicABmGeSMY9wdj8cZX8xcIOHkeCLBzEODsuqpj07fH6eS7fxLaYziXovk8/bavFGSkWw28NdCtcxw0zQewCACzIOfHPX8V6otB6MiikiZpi1BkuOcGmac46Lw+U1t3Rl7fJ9WzanFGMwCTgDJK9lPabrUSNjp7ZWzPdnlayBzicdcABbVoLNaKCNkdFbKOnbGMMEcDW4Gw7DyH9l7gAOgU8+VEf5afv/o6LZj75GQbXwv15cY2yQadqY2F3Lmd7ISOnVryDjfw8fBTKzcAr7M5hut1oaVjgeb0JdI5pwcbEAHfl7jbPktGIoavKS6lpBJe/wCeh2js6kt7bK10xwY0jZqv1moilujizHJWcr42nPUNAA8t89Oy6NVoAyzs9Uuktrpqfalgo2NaGbgknABIOCCwktOx64AnK5d/1FY7DEJLvdKSj5geRsszWufjsATuo6e076pPoybb8M+x2lbUIx1WEcPT/Dyx2+jY24RsudYY3MnqJI+QSh7Q1w5AcBpAHs9P7nMnoaGgtlKIKGkpqOnYNmQxtjY0e4bKn9XceLdTOkp9O0RrH4aWVEuWszze0C0gHoDg7jceYVNak1tqrUMjnXW91UrHNLTEx3o4+U9RyNwD26+C06eyL+8fOuZ4Xj8LQmld0KOlNZ/OJoHWHGnSdlEkFtc+9VbdgKc4hz5yHbHm0OVK6q4qav1A6eOesigopmOZ6pFC30Ya4YOcglxwepO3UYOFBkX6C02TbWusY5fF6/8ACCtd1au96BERaRMEREAREQHc0Ndr7ZtSU9Zp2OWa4Yc1kMcbpPSgjcFrd3DbOPLPZaq0LctYVtFSv1JZaanEsDZDLFLyvDiAcOiPxcbg+0SDjbc8uQbdW1lurY62gqZqWpiOWSxPLXN2wcEeRIU3sfF/XVqpm0zblFVxMZysFVC15aNvpDBP4k9Vj7V2fO7j0FHPF5z/AGaK7W4VJ9JvHgaxRZil47a0fExrYbVG9sgcXNp3e2P6SC47eYwV8oeOWuY8c7rbLs0e3TdcdTsR17+/bC/Ork3d8Y+r+DR+40vE1EizC7jtrYuaRFaQBnIFM7B3+126L41PG/XM0bGsmoIHNfzF0dMPaGMcpyTt3232Hnn6uTd3xj6v4H3KlwZqRFk+v4xa+qsht2ip2l5fyxU0eME5DfaBOB093XK8D+J+un1BmOoqoE78owGg4xkADHnjoukeTNdrpTXueHtKn3Jmv147rdbbaqSSruVfT0kEfx3yyBoHl7/JZFr+ImuK2IRT6nuLWg5/lSeiPTHVmDjfp0UaqaieqmdPUzSTSuOXPkcXOPvJXelyYef3KnojxPaf9MTVd+4w6GtQAjuL7jIcHlpIy/AwTu44H+c7+/Fdaj4/3GeKaGxWaKjycR1FRJ6RwHjyAAA9O5A81SisHhFw5qdX1orq5skFlhf/ADJBs6cj6DP3Pb3rXttgWlNro85+P5gjrbRqYbbwjvzas4maq0jcr6bn/CbTQwDmfTRejdUSBw+K74wO+5BAGMYVSVM8tTIZqiWWadxy+SR5cXbDHXf/ACtVcVKSmoOEt3o6OCOCnhpAyONgw1oDm7BZQWv+lpW3RpxS8lggpXMrhOUn3hERDqEREAREQBERAEREAREQBERAEREAREQBEU54O6HbrS+Siqm9Fb6EMfUhp9uTmJ5WjwzynJ7L6k5PCPMpKC5zPRwi4c1Or60V1c2SCywv/mSDZ05H0Gfue3vWnKCkpqCiho6OCOCnhYGRxsGGtA7BKCkpqCiho6OCOCnhYGRxsGGtA7BfZX06agjFr13VfgRLjH82V9+7j9TVkla24x/Nlffu4/U1ZJU9z1kX2HZvzCIinLQiIgCIiAIiIAiIgCIiAIiIAiIgCIiAK7/gq/Lai+zTfnKqQV3/AAVfltRfZpvzlXWj10T3XZSL0REWgYhEuMfzZX37uP1NWSVrbjH82V9+7j9TVklRXPWRrWHZvzCIinLQiIgCIiAIiIAiIgCIiAIiIAiIgCIiAK7/AIKvy2ovs035yqkFd/wVfltRfZpvzlXWj10T3XZSL0REWgYhEuMfzZX37uP1NWSVrbjH82V9+7j9TVklRXPWRrWHZvzCIinLQiIgCIiAIiIAiIgCIiAIiIAiIgCIiAK7/gq/Lai+zTfnKqQV3/BV+W1F9mm/OVdaPXRPddlIvRERaBiES4x/Nlffu4/U1ZJWtuMfzZX37uP1NWSVFc9ZGtYdm/MIiKctCIiAIiIAiIgCIiAIiIAiIgCIiAIiIAu1pfVV/wBMOqHWK4OozUholxGx/Ny5x8YHxP8AdcVETwfGk1hk2/1X4gf7hf8A8aH/AKJ/qvxA/wBwv/40P/RQlF658uJ5+lDgiV3jiLrO72ye23G9OnpZ28ssfoIm8wznqGg9lFERfG2956UVHcgiIvh9CIiAIiIAiIgCIiA//9k=" width="46" height="46" alt="AL Tsunagaru Travel Logo">
+      <img src="data:image/jpeg;base64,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" height="46" alt="AL Tsunagaru Travel Logo">
       <div class="contact-logo-text">
         <span class="co-name">AL Tsunagaru Travel</span>
         <span class="co-sub">Tokyo, Japan</span>
